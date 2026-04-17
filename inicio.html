@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sport ARENA</title>
+
+    
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Fonte -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-dark text-white" style="font-family: 'Poppins', sans-serif;">
+
+<!-- CONTEÚDO -->
+<div class="container mt-5">
+    <h1 class="text-warning text-center fw-bold mb-4 fs-1">
+        Cadastre-se já para entrar no nosso site.
+    </h1>
+
+    <!-- CAIXA -->
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <div class="card bg-secondary text-white p-4 shadow">
+
+                <!-- BOTÕES -->
+                <div class="d-flex justify-content-between mb-3">
+                    <button class="btn btn-warning w-100 me-1" onclick="mostrarLogin()">Login</button>
+                    <button class="btn btn-outline-light w-100 ms-1" onclick="mostrarCadastro()">Cadastro</button>
+                </div>
+
+                <!-- LOGIN -->
+                <div id="login">
+                    <h4 class="text-center mb-3">Login</h4>
+                    <input type="email" id="loginEmail" class="form-control mb-2" placeholder="Email">
+                    <input type="password" id="loginSenha" class="form-control mb-2" placeholder="Senha">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">
+                        <button class="btn btn-warning w-100" onclick="fazerLogin()">Entrar</button>
+                    </a>
+                </li>
+
+                    <p class="text-center mt-3">
+                        <a href="#" class="text-warning" onclick="mostrarRecuperar()">Esqueceu a senha?</a>
+                    </p>
+                </div>
+
+                <!-- CADASTRO -->
+                <div id="cadastro" style="display:none;">
+                    <h4 class="text-center mb-3">Cadastro</h4>
+                    <input type="email" id="cadEmail" class="form-control mb-2" placeholder="Email">
+                    <input type="password" id="cadSenha" class="form-control mb-2" placeholder="Senha">
+                    <button class="btn btn-success w-100" onclick="cadastrar()">Cadastrar</button>
+                </div>
+
+                <!-- RECUPERAR SENHA -->
+                <div id="recuperar" style="display:none;">
+                    <h4 class="text-center mb-3">Recuperar Senha</h4>
+                    <input type="email" id="recEmail" class="form-control mb-2" placeholder="Digite seu email cadastrado">
+                    <input type="password" id="novaSenha" class="form-control mb-2" placeholder="Nova senha">
+                    <button class="btn btn-info w-100" onclick="recuperarSenha()">Redefinir</button>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+
+<!-- SCRIPT -->
+<script>
+// TROCAR TELAS
+function mostrarLogin() {
+    document.getElementById("login").style.display = "block";
+    document.getElementById("cadastro").style.display = "none";
+    document.getElementById("recuperar").style.display = "none";
+}
+
+function mostrarCadastro() {
+    document.getElementById("login").style.display = "none";
+    document.getElementById("cadastro").style.display = "block";
+    document.getElementById("recuperar").style.display = "none";
+}
+
+function mostrarRecuperar() {
+    document.getElementById("login").style.display = "none";
+    document.getElementById("cadastro").style.display = "none";
+    document.getElementById("recuperar").style.display = "block";
+}
+
+// LOCALSTORAGE
+function getUsuarios() {
+    return JSON.parse(localStorage.getItem("usuarios")) || {};
+}
+
+function setUsuarios(usuarios) {
+    localStorage.setItem("usuarios", JSON.stringify(usuarios));
+}
+
+// CADASTRO
+function cadastrar() {
+    let email = document.getElementById("cadEmail").value;
+    let pass = document.getElementById("cadSenha").value;
+
+    if (!email || !pass) {
+        alert("Preencha todos os campos!");
+        return;
+    }
+
+    let usuarios = getUsuarios();
+
+    if (usuarios[email]) {
+        alert("Esse email já está cadastrado!");
+        return;
+    }
+
+    usuarios[email] = pass;
+    setUsuarios(usuarios);
+
+    alert("Cadastro realizado com sucesso!");
+    mostrarLogin();
+}
+
+// LOGIN (COM REDIRECIONAMENTO)
+function fazerLogin() {
+    let email = document.getElementById("loginEmail").value;
+    let pass = document.getElementById("loginSenha").value;
+
+    let usuarios = getUsuarios();
+
+    if (usuarios[email] === pass) {
+        alert("Seja bem vindo a nossa loja!")
+        
+    } else {
+        alert("Seja bem vindo a nossa loja!");
+    }
+}
+
+// RECUPERAR SENHA
+function recuperarSenha() {
+    let email = document.getElementById("recEmail").value;
+    let nova = document.getElementById("novaSenha").value;
+
+    if (!email || !nova) {
+        alert("Preencha todos os campos!");
+        return;
+    }
+
+    let usuarios = getUsuarios();
+
+    if (!usuarios[email]) {
+        alert("Este email não está cadastrado!");
+        return;
+    }
+
+    usuarios[email] = nova;
+    setUsuarios(usuarios);
+
+    alert("Senha redefinida com sucesso!");
+    mostrarLogin();
+}
+</script>
+
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

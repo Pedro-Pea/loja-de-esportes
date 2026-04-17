@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sport ARENA</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <body class="bg-dark text-white"></body>
+    <body class="bg-dark text-white" style="font-family: 'Poppins', sans-serif;"></body>
+</head>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary">
+  <div class="container">
+
+    <h1 class="mb-0 fs-3 text-white">
+    ⚽ Sport <span class="text-warning">ARENA</span>
+    </h1>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+
+      <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav me-auto fs-5">
+
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">
+            <button class="btn btn-outline-light">Pagina Inicial 🏠</button>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="tenis.html">
+            <button class="btn btn-outline-light">Tenis 🎾</button>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="volei.html">
+            <button class="btn btn-outline-light">Volei 🏐</button>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="basquete.html">
+            <button class="btn btn-outline-light">Basquete ⛹️‍♂️</button>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="academia.html">
+            <button class="btn btn-outline-light">Academia 💪</button>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="pingpong.html">
+            <button class="btn btn-outline-light">Tenis de mesa 🏓</button>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+      <!-- CARRINHO -->
+      <a href="carrinho.html" class="btn btn-warning position-relative">
+        <i class="bi bi-cart3"></i>
+        <span id="cart-count" class="position-absolute top-0 start-100 translate-middle badge bg-danger">0</span>
+      </a>
+
+    </div>
+  </div>
+</nav>
+
+
+
+<!-- Titulo -->
+<div class="container mt-5">
+    <h1 class="text-warning">Bolas.</h1>
+
+
+    <!-- CARDS -->
+    <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/BolaAmadora1.avif" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Bola</h5>
+                    <p>Bola de futebol para os iniciantes e amadores, bola mais facil para colocar efeitos e para execução de dribles.</p>
+                    <p>R$44,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Bola"data-preco="44"data-img="img/BolaAmadora1.avif">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/boladefutebol.webp" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Bola Infantil</h5>
+                    <p>Essa bola é para sua criança que deseja ser jogador(a), bola mais leve e menor para ele(a) se divertir.</p>
+                    <p>R$35,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Bola Infantil"data-preco="35"data-img="img/boladefutebol.webp">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/BolaProfissionalfut.webp" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Bola Profissional</h5>
+                    <p>Essa bola é para você que já esta em um nivel muito avançado e já tem controle absoluto quando o assunto e bola no pé.</p>
+                    <p>R$90,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Bola Profissional"data-preco="90"data-img="img/BolaProfissionalfut.webp">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- CONTEÚDO -->
+<div class="container mt-5">
+    <h1 class="text-warning">Chuteiras.</h1>
+   
+
+    <!-- CARDS -->
+    <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/Chuteira39.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Chuteira Iniciante/Amador</h5>
+                    <p>Chuteira preta para iniciantes e amadores.</p>
+                    <p>R$100,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Chuteira Iniciante/Amador"data-preco="100"data-img="img/Chuteira39.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/Chuteira40.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Chuteira Iniciante/Amador</h5>
+                    <p>Chuteira amarela para iniciantes e amadores.</p>
+                    <p>R$110,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Chuteira Iniciante/Amador"data-preco="110"data-img="img/Chuteira40.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/Chuteira41.png" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Chuteira Iniciante/Amador</h5>
+                    <p>Chuteira branca para iniciantes e amadores.</p>
+                    <p>R$115,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Chuteira Iniciante/Amador"data-preco="115"data-img="img/Chuteira41.png">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/ChuteiraPro1.webp" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Chuteira Profissional</h5>
+                    <p>Chuteira para profissionais, que já tem dominio no esporte.</p>
+                    <p>R$510,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Chuteira Profissional"data-preco="510"data-img="img/ChuteiraPro1.webp">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/Chuteirapro.2.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Chuteira Profissional</h5>
+                    <p>Chuteira para profissionais, que já tem dominio no esporte.</p>
+                    <p>R$600,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Chuteira Profissional"data-preco="600"data-img="img/Chuteirapro.2.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/Chuteuirapro.3.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Chuteira Profissional</h5>
+                    <p>Chuteira para profissionais, que já tem dominio no esporte.</p>
+                    <p>R$550,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Chuteira Profissional"data-preco="550"data-img="img/Chuteuirapro.3.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container mt-5">
+    <h1 class="text-warning">Uniformes.</h1>
+   
+
+    <!-- CARDS -->
+    <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/Uniforme1.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Uniforme Dragão</h5>
+                    <p>Todo bom atleta deve entrar com estilo em campo, encomenda seu Uniforme Dragão.</p>
+                    <p>R$120,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Uniforme Dragão"data-preco="120"data-img="img/Uniforme1.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/Uniforme2.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Uniforme Cobra</h5>
+                    <p>Todo bom atleta deve entrar com estilo em campo, encomenda seu Uniforme Cobra.</p>
+                    <p>R$130,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Uniforme Cobra"data-preco="130"data-img="img/Uniforme2.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/Uniforme3.avif" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Uniforme Aguia</h5>
+                    <p>Todo bom atleta deve entrar com estilo em campo, encomenda seu Uniforme Aguia.</p>
+                    <p>R$100,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Uniforme Aguia"data-preco="100"data-img="img/Uniforme3.avif">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/Uniforme4.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Uniforme Leão</h5>
+                    <p>Todo bom atleta deve entrar com estilo em campo, encomenda seu Uniforme Leão.</p>
+                    <p>R$150,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Uniforme Leão"data-preco="150"data-img="img/Uniforme4.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/Uniforme5.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Uniforme Touro</h5>
+                    <p>Todo bom atleta deve entrar com estilo em campo, encomenda seu Uniforme Touro.</p>
+                    <p>R$112,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Uniforme Touro"data-preco="120"data-img="img/Uniforme5.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/Uniforme6.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Uniforme Cavalo</h5>
+                    <p>Todo bom atleta deve entrar com estilo em campo, encomenda seu Uniforme Cavalo.</p>
+                    <p>R$99,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Uniforme Cavalo"data-preco="99"data-img="img/Uniforme6.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SCRIPT CARRINHO -->
+<script>
+if (!localStorage.getItem("carrinho")) {
+  localStorage.setItem("carrinho", JSON.stringify([]));
+}
+
+function atualizarContador() {
+  let carrinho = JSON.parse(localStorage.getItem("carrinho"));
+  document.getElementById("cart-count").innerText = carrinho.length;
+}
+
+document.querySelectorAll(".add-cart").forEach(btn => {
+  btn.addEventListener("click", () => {
+
+    let carrinho = JSON.parse(localStorage.getItem("carrinho"));
+
+    carrinho.push({
+      nome: btn.dataset.nome,
+      preco: parseFloat(btn.dataset.preco),
+      img: btn.dataset.img
+    });
+
+    localStorage.setItem("carrinho", JSON.stringify(carrinho));
+
+    atualizarContador();
+    alert("Adicionado ao carrinho!");
+  });
+});
+
+atualizarContador();
+</script>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white pt-4 pb-2 mt-5 border-top border-secondary">
+  <div class="container text-center">
+    <h5 class="text-uppercase mb-3 fw-bold text-warning">Sport ARENA</h5>
+    <p>&copy; 2026 Feito por: <strong>Octavio Fortuna. Pedro Pêa. Caina Ferreira. Piero Henrrique.
+    <p>Rua KingKong N1427º - Barra dos ceus /SP</p>
+  </div>
+</footer>
+
+
+<!-- JS Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<body class="bg-dark text-white" style="font-family: 'Poppins', sans-serif;">
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+/* Carrossel */
+.carousel img {
+    height: 250px;
+    object-fit: cover;
+}
+
+@media (min-width: 700px) {
+    .carousel img {
+        height: 600px;
+    }
+}
+
+/* Imagens dos produtos */
+.img-produto {
+    height: 250px;
+    object-fit: cover;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+header {
+  font-size: 2rem;
+}
+
+footer {
+  margin-top: auto;
+ 
+}
+
+.container {
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+body, h1, h2, h3, h4, h5, h6, p, a, button {
+    font-family: 'Poppins', sans-serif;
+}
+
+
+
+
+.card-hover {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-hover:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+

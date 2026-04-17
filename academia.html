@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sport ARENA</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <body class="bg-dark text-white"></body>
+    <body class="bg-dark text-white" style="font-family: 'Poppins', sans-serif;"></body>
+</head>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary">
+  <div class="container">
+
+    <h1 class="mb-0 fs-3 text-white">
+    💪 Sport <span class="text-warning">ARENA</span>
+    </h1>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+
+      <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav me-auto fs-5">
+
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">
+            <button class="btn btn-outline-light">Pagina Inicial 🏠</button>
+          </a>
+        </li>
+        
+        <li class="nav-item">
+          <a class="nav-link" href="futebol.html">
+            <button class="btn btn-outline-light">Futebol ⚽</button>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="tenis.html">
+            <button class="btn btn-outline-light">Tenis 🎾</button>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="volei.html">
+            <button class="btn btn-outline-light">Volei 🏐</button>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="basquete.html">
+            <button class="btn btn-outline-light">Basquete ⛹️‍♂️</button>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="pingpong.html">
+            <button class="btn btn-outline-light">Tenis de mesa 🏓</button>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+      <!-- CARRINHO -->
+      <a href="carrinho.html" class="btn btn-warning position-relative">
+        <i class="bi bi-cart3"></i>
+        <span id="cart-count" class="position-absolute top-0 start-100 translate-middle badge bg-danger">0</span>
+      </a>
+
+    </div>
+  </div>
+</nav>
+
+
+
+<!-- Titulo -->
+<div class="container mt-5">
+    <h1 class="text-warning">Halteres.</h1>
+
+
+    <!-- CARDS -->
+    <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/peso5kg.webp" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Peso 5Kg</h5>
+                    <p>Peso para iniciantes de 5Kg, começe de vagar, caso não tenha preparo pesos maiores pode trazer lesão.</p>
+                    <p>R$60,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Peso 5Kg"data-preco="60"data-img="img/peso5kg.webp">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/peso20kg.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Peso 20Kg</h5>
+                    <p>Peso para quem já tem um tempo de academis, peso de 20Kg.</p>
+                    <p>R$335,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Peso 20Kg"data-preco="335"data-img="img/peso20kg.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/peso50kg.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Peso 50Kg</h5>
+                    <p>Peso para atletas que estão muito avançado no esporte, peso 50Kg (1 UNIDADE).</p>
+                    <p>R$1550,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Peso 50Kg"data-preco="1550"data-img="img/peso50kg.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- CONTEÚDO -->
+<div class="container mt-5">
+    <h1 class="text-warning">Sua academia.</h1>
+   
+
+    <!-- CARDS -->
+    <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/kithalters..jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Kit halteres.</h5>
+                    <p>Kit de halteres para atletas iniciantes até os profissionais.</p>
+                    <p>R$4.100,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Kit halteres"data-preco="4100"data-img="img/kithalters..jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/suportedeanilhas.png" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Suporte para anilhas.</h5>
+                    <p>Suporte para suas anilhas, iten essencial para manter a academia organizada.</p>
+                    <p>R$7110,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Suporte para anilhas"data-preco="7110"data-img="img/suportedeanilhas.png">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/suportedebarracombarras.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Suporte com barras.</h5>
+                    <p>Suporte com barras, iten essencial para manter uma cademia organizada.</p>
+                    <p>R$1.115,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Suporte com barras"data-preco="1115"data-img="img/suportedebarracombarras.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/legpress.webp" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Leg press.</h5>
+                    <p>Leg press, aparelho para treino de perna.</p>
+                    <p>R$4.990,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Leg press"data-preco="4490"data-img="img/legpress.webp">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/cadeiraextensora.webp" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Cadeira extensora.</h5>
+                    <p>Cadeira extensora, aparelho para treino de perna.</p>
+                    <p>R$13.390,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Cadeira extensora"data-preco="13390"data-img="img/cadeiraextensora.webp">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/bancodeacademia.webp" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Banco.</h5>
+                    <p>Bnaco, muito utilizado para diversos exercicios.</p>
+                    <p>R$550,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Banco"data-preco="550"data-img="img/bancodeacademia.webp">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container mt-5">
+    <h1 class="text-warning">Regatas.</h1>
+   
+
+    <!-- CARDS -->
+    <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/regatatreinofeminina1.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Regata preta</h5>
+                    <p>Regata feminina para um treino pesado.</p>
+                    <p>R$120,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Uniforme Dragão"data-preco="120"data-img="img/regatatreinofeminina1.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/regatatreinofeminina2.webp" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Regata azul claro</h5>
+                    <p>Regata feminina para um treino pesado.</p>
+                    <p>R$130,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Uniforme Cobra"data-preco="130"data-img="img/regatatreinofeminina2.webp">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/regatatreinofeminina3.webp" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Uniforme rosa</h5>
+                    <p>Regata feminina para um treino pesado.</p>
+                    <p>R$100,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Uniforme Aguia"data-preco="100"data-img="img/regatatreinofeminina3.webp">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/regatatreinomasculino1.webp" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Uniforme Leão</h5>
+                    <p>Além de treinar para ficar mostro, vai treinar com estilo.</p>
+                    <p>R$150,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Uniforme Leão"data-preco="150"data-img="img/regatatreinomasculino1.webp">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/regatatreinomasculina2.webp" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Uniforme Touro</h5>
+                    <p>Além de treinar para ficar mostro, vai treinar com estilo.</p>
+                    <p>R$112,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Uniforme Touro"data-preco="120"data-img="img/regatatreinomasculina2.webp">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/regatatreinomasculina3.webp" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Uniforme Cavalo</h5>
+                    <p>Além de treinar para ficar mostro, vai treinar com estilo.</p>
+                    <p>R$99,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Uniforme Cavalo"data-preco="99"data-img="img/regatatreinomasculina3.webp">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SCRIPT CARRINHO -->
+<script>
+if (!localStorage.getItem("carrinho")) {
+  localStorage.setItem("carrinho", JSON.stringify([]));
+}
+
+function atualizarContador() {
+  let carrinho = JSON.parse(localStorage.getItem("carrinho"));
+  document.getElementById("cart-count").innerText = carrinho.length;
+}
+
+document.querySelectorAll(".add-cart").forEach(btn => {
+  btn.addEventListener("click", () => {
+
+    let carrinho = JSON.parse(localStorage.getItem("carrinho"));
+
+    carrinho.push({
+      nome: btn.dataset.nome,
+      preco: parseFloat(btn.dataset.preco),
+      img: btn.dataset.img
+    });
+
+    localStorage.setItem("carrinho", JSON.stringify(carrinho));
+
+    atualizarContador();
+    alert("Adicionado ao carrinho!");
+  });
+});
+
+atualizarContador();
+</script>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white pt-4 pb-2 mt-5 border-top border-secondary">
+  <div class="container text-center">
+    <h5 class="text-uppercase mb-3 fw-bold text-warning">Sport ARENA</h5>
+    <p>&copy; 2026 Feito por: <strong>Octavio Fortuna. Pedro Pêa. Caina Ferreira. Piero Henrrique.
+    <p>Rua KingKong N1427º - Barra dos ceus /SP</p>
+  </div>
+</footer>
+
+
+<!-- JS Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<body class="bg-dark text-white" style="font-family: 'Poppins', sans-serif;">
+  <script src="js/script.js"></script>
+</body>
+</html>

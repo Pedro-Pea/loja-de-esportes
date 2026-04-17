@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sport ARENA</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <body class="bg-dark text-white"></body>
+    <body class="bg-dark text-white" style="font-family: 'Poppins', sans-serif;"></body>
+</head>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary">
+  <div class="container">
+
+    <h1 class="mb-0 fs-3 text-white">
+    🎾 Sport <span class="text-warning">ARENA</span> 
+    </h1>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+
+      <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav me-auto fs-5">
+
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">
+            <button class="btn btn-outline-light">Pagina Inicial 🏠</button>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="futebol.html">
+            <button class="btn btn-outline-light">Futebol ⚽</button>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="volei.html">
+            <button class="btn btn-outline-light">Volei 🏐</button>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="basquete.html">
+            <button class="btn btn-outline-light">Basquete ⛹️‍♂️</button>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="academia.html">
+            <button class="btn btn-outline-light">Academia 💪</button>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="pingpong.html">
+            <button class="btn btn-outline-light">Tenis de mesa 🏓</button>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+      <!-- CARRINHO -->
+      <a href="carrinho.html" class="btn btn-warning position-relative">
+        <i class="bi bi-cart3"></i>
+        <span id="cart-count" class="position-absolute top-0 start-100 translate-middle badge bg-danger">0</span>
+      </a>
+
+    </div>
+  </div>
+</nav>
+
+
+
+<!-- Titulo -->
+<div class="container mt-5">
+    <h1 class="text-warning">Bolas.</h1>
+
+
+    <!-- CARDS -->
+    <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/Bolainiciantetenis.webp" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Bola Iniciante/Infantil</h5>
+                    <p>Bola de tenis para iniciantes ou para seu filho(a) pequeno(a).</p>
+                    <p>R$45,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Bola Iniciante/Infantil"data-preco="45"data-img="img/Bolainiciantetenis.webp">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/tubodebolinha.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Bola Amador</h5>
+                    <p>Essa bola é para você que está começando evoluir, e já tem um pouco de noção no esporte.</p>
+                    <p>R$60,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Bola Amador"data-preco="60"data-img="img/tubodebolinha.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/Bolaprofitenis.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Bola Profissional</h5>
+                    <p>Essa bola é para você que já esta em um nivel muito avançado e já tem controle absoluto.</p>
+                    <p>R$90,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Bola Profissional"data-preco="90"data-img="img/Bolaprofitenis.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- Titulo -->
+<div class="container mt-5">
+    <h1 class="text-warning">Raquetes.</h1>
+
+
+    <!-- CARDS -->
+    <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/Raqueteinfantiltenis.webp" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Raquete Infantil</h5>
+                    <p>Raquete de tenis para seu filho(a) pequeno(a) que deseja começar nesse esporte.</p>
+                    <p>R$450,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Raquete Infantil"data-preco="450"data-img="img/Raqueteinfantiltenis.webp">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/raquetedetenisiniciante.webp" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Raquete Iniciante</h5>
+                    <p>Raquete para adultos iniciantes, que estão começando agora nesse esporte.</p>
+                    <p>R$1.770,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Raquete Iniciante"data-preco="1770"data-img="img/raquetedetenisiniciante.webp">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/raquetedetenisamador.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Raquete Amador</h5>
+                    <p>Raquete para quem já tem noção do esporte e tem um bom nivel de jogo.</p>
+                    <p>R$2.300,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Raquete Amador"data-preco="2300"data-img="img/raquetedetenisamador.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/raquetedetenisprofissional.1.jpg" class="card-img-top img-produto" style="height: 300px;"  >
+                <div class="card-body">
+                    <h5 class="text-warning">Raquete Profissional</h5>
+                    <p>Raquete para profissionais, atletas da elite que brigam pelo topo do mundo.</p>
+                    <p>R$2.510,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Raquete Profissional"data-preco="2510"data-img="img/raquetedetenisprofissional.1.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- CONTEÚDO -->
+<div class="container mt-5">
+    <h1 class="text-warning">Tênis.</h1>
+   
+
+    <!-- CARDS -->
+    <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/tenisamadortenis1.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Tenis Iniciante/Amador</h5>
+                    <p>Tenis rosa para iniciantes e amadores.</p>
+                    <p>R$350,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Tenis Iniciante/Amador"data-preco="350"data-img="img/tenisamadortenis1.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/tenisamadortenis2.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Tenis Iniciante/Amador</h5>
+                    <p>Tenis azul para iniciantes e amadores.</p>
+                    <p>R$500,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Tenis Iniciante/Amador"data-preco="500"data-img="img/tenisamadortenis2.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/tenisamadortenis3.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Tenis Iniciante/Amador</h5>
+                    <p>Tenis azul escuro para iniciantes e amadores.</p>
+                    <p>R$412,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Tenis Iniciante/Amador"data-preco="412"data-img="img/tenisamadortenis3.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/tenisprofissonaltenis1.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Tenis Profissional</h5>
+                    <p>Tenis para profissionais ou para atletas que já tem dominio no esporte.</p>
+                    <p>R$700,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Tenis Profissional"data-preco="700"data-img="img/tenisprofissonaltenis1.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/tenisprofissonaltenis2.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Tenis Profissional</h5>
+                    <p>Tenis para profissionais ou para atletas que já tem dominio no esporte.</p>
+                    <p>R$650,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Tenis Profissional"data-preco="650"data-img="img/tenisprofissonaltenis2.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/tenisprofissonaltenis3.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Tenis Profissional</h5>
+                    <p>Tenis para profissionais ou para atletas que já tem dominio no esporte.</p>
+                    <p>R$890,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Tenis Profissional"data-preco="890"data-img="img/tenisprofissonaltenis3.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container mt-5">
+    <h1 class="text-warning">Blusas.</h1>
+   
+
+    <!-- CARDS -->
+    <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/camisamasculina1.webp" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Blusa Amarela e Laranja</h5>
+                    <p>Todo bom atleta deve entrar com estilo em campo, encomenda sua blusa agora.</p>
+                    <p>R$120,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Blusa Amarela e Laranja"data-preco="120"data-img="img/camisamasculina1.webp">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/camisamasculina2.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Blusa diversas cores</h5>
+                    <p>Todo bom atleta deve entrar com estilo em campo, encomenda sua blusa agora.</p>
+                    <p>R$130,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Blusa diversas cores"data-preco="130"data-img="img/camisamasculina2.jpg">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/camisamasculina3.jpg" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Uniforme Laranja</h5>
+                    <p>Todo bom atleta deve entrar com estilo em campo, encomenda sua blusa agora.</p>
+                    <p>R$130,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Uniforme Laranja"data-preco="130"data-img="img/Uniforme3.avif">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/camisafeminana1.webp" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Camisa Rosa</h5>
+                    <p>Todo bom atleta deve entrar com estilo em campo, encomenda sua blusa agora.</p>
+                    <p>R$150,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Camisa Rosa"data-preco="150"data-img="img/camisafeminana1.webp">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/camisafeminina2.webp" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Camisa Vulcão</h5>
+                    <p>Todo bom atleta deve entrar com estilo em campo, encomenda sua blusa agora.</p>
+                    <p>R$112,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Camisa Vulcão"data-preco="120"data-img="img/camisafeminina2.webp">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card h-100 bg-secondary text-white">
+                <img src="img/camisafeminina3.webp" class="card-img-top img-produto" style="height: 300px;">
+                <div class="card-body">
+                    <h5 class="text-warning">Camisa Roxa e Preta</h5>
+                    <p>Todo bom atleta deve entrar com estilo em campo, encomenda sua blusa agora.</p>
+                    <p>R$109,00</p>
+                    <button class="btn btn-warning w-100 add-cart"data-nome="Camisa Roxa e Preta"data-preco="100"data-img="img/camisafeminina3.webp">Adicionar ao carrinho</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SCRIPT CARRINHO -->
+<script>
+if (!localStorage.getItem("carrinho")) {
+  localStorage.setItem("carrinho", JSON.stringify([]));
+}
+
+function atualizarContador() {
+  let carrinho = JSON.parse(localStorage.getItem("carrinho"));
+  document.getElementById("cart-count").innerText = carrinho.length;
+}
+
+document.querySelectorAll(".add-cart").forEach(btn => {
+  btn.addEventListener("click", () => {
+
+    let carrinho = JSON.parse(localStorage.getItem("carrinho"));
+
+    carrinho.push({
+      nome: btn.dataset.nome,
+      preco: parseFloat(btn.dataset.preco),
+      img: btn.dataset.img
+    });
+
+    localStorage.setItem("carrinho", JSON.stringify(carrinho));
+
+    atualizarContador();
+    alert("Adicionado ao carrinho!");
+  });
+});
+
+atualizarContador();
+</script>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white pt-4 pb-2 mt-5 border-top border-secondary">
+  <div class="container text-center">
+    <h5 class="text-uppercase mb-3 fw-bold text-warning">Sport ARENA</h5>
+    <p>&copy; 2026 Feito por: <strong>Octavio Fortuna. Pedro Pêa. Caina Ferreira. Piero Henrrique.
+    <p>Rua KingKong N1427º - Barra dos ceus /SP</p>
+  </div>
+</footer>
+
+
+<!-- JS Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<body class="bg-dark text-white" style="font-family: 'Poppins', sans-serif;">
+  <script src="js/script.js"></script>
+</body>
+</html>
